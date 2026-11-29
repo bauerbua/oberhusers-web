@@ -22,6 +22,11 @@
 - [x] Possibly remove SMOKE test from deployment pipeline if it continues to not work (everything works as expected in production)
   - [x] Entfernt: Der ALTCHA-Smoke-Test liess zuletzt zwei erfolgreiche Deploys als «failure» enden, obwohl der Endpoint in Produktion korrekt antwortet (HTTP 200). Build-Verifikation und FTP-Deploy-Schritt bleiben bestehen.
 - [ ] Image carousel/ gallery on bottom of each subpage
+- [ ] Optimize images (next/image, responsive sizes, weitere Formate)
+- [x] Remove unused files and assets
+  - [x] Nicht verwendete Fotos aus `src/assets/fotos/` entfernt
+  - [x] Nicht verwendete Design-System-Grafiken entfernt; nur `logo-abzeichen.svg` und `huegel-1-umriss.svg` bleiben in `src/assets/design-system/`
+  - [x] Konzept-/Referenzartefakte (`.impeccable/`) und Quelldokumente entfernt; Inhalte in PRODUCT.md, SHAPE.md, DESIGN.md und TODO.md konsolidiert
 
 # The rest
 - [ ] Subpages should get the color from the link/ defined in the frontmatter of the page
@@ -42,13 +47,13 @@
   - [x] Mailversand per PHPMailer über Infomaniak-SMTP (statt `mail()`); Zugangsdaten aus `.env` bzw. GitHub-Secrets, nicht committet
   - [x] Frontend: `src/lib/forms-endpoint.ts` (Standard `/api/senden.php`), `src/lib/forms.ts`; Formulare senden direkt an das PHP-Skript
   - [x] Datenschutz-Abschnitt im Impressum angepasst
-  - [x] Setup-Doku `docs/hostfactory-setup.md`
+  - [x] Setup-Doku in `PRODUCT.md` (Abschnitt «Deployment & Hosting») dokumentiert
   - [x] Deployment per GitHub Actions: Build, `config.php` aus Secrets, SFTP-Upload nach Hostfactory (`.github/workflows/deploy.yml`, `scripts/generate-config.mjs`)
 - [x] Hero section accessible name (`aria-labelledby` zeigt jetzt auf die H1)
 - [x] Partner-Logos durch echte ersetzt — offizielle Logos (IP-Suisse, SEMAG, Emmentaler AOP, GalloSuisse-„Schweizer Ei“ direkt von der Website; Stallvisite = Schweizer Bäuerinnen & Bauern in Braun-Tusche, weil das offizielle Logo nur als weisse Version existiert). Platzhalter alle ersetzt.
   - [x] Falls je ein offizielles Farb-Bild für Stallvisite verfügbar: austauschen
 - [x] „Schweizer Ei“ als fünftes Label in „Partner & Zertifizierungen“ ergänzt (echtes GalloSuisse-Logo «Das Schweizer Ei», 1 Satz, Link gallosuisse.ch); Grid auf 5 Spalten (Desktop) und DESIGN.md aktualisiert
-- [x] UI/UX for eier.astro including `./Eierabopreise.odt` (Text → Eierabo-Preise → Formular; «Was bleibt/Wie ändert sich» und FAQ entfernt)
+- [x] UI/UX for eier.astro including Eierabo-Preise (Text → Eierabo-Preise → Formular; «Was bleibt/Wie ändert sich» und FAQ entfernt)
 - [x] Hero image should appear earlier on the page (Not needing to scroll down). Full-bleed und im ersten Viewport sichtbar.
 - [x] Logo in der Navigation mit allen drei Abzeichen (Huhn, Klee, Kuh) — `logo-abzeichen.svg`; Linkbreite entspricht jetzt der sichtbaren Bildbreite
 - [x] Bei Form feldern, die benötigt werden einen * zum Label hinzufügen
@@ -83,4 +88,4 @@
 - [x] Change "Kindernachmittage" service to be named "Chinderhof"
 - [x] Text should be Arial Nova Light instead of regular Arial
 - [x] Buttons should be a little less popping. Client suggested removing the border rim. Maybe at first try making the border circle a little lighter. Then also try out other options. Present all of them so i can suggest them to my client. (Umgesetzt: nur farbige unregelmässige Fläche, kein Rand/Unterstrich, Hover-Morph)
-- [x] Integrate texts form `./Texte website.odt`
+- [x] Integrate texts from the former website source documents

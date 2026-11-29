@@ -72,7 +72,7 @@ components:
 
 ## Overview
 
-**Creative North Star: "Die Kieselmarke — ein Hof zum Anfassen"** *(Update 25.10.2026: auf die neue Identität von der Design-System-Abgabe [assets/oberhusers-design-system.pdf] umgestellt.)*
+**Creative North Star: "Die Kieselmarke — ein Hof zum Anfassen"** *(Update 25.10.2026: auf die neue Identität aus der Design-System-Abgabe umgestellt. Die PDF-Quelle wird nicht mehr im Repo gehalten; Farben, Typografie und Regeln in diesem Dokument sind massgebend.)*
 
 Die neue Identität kommt vom Logo: drei handgezeichnete Kiesel (Gelb-Huhn, Grün-Kleeblatt, Altrosa-Kuh) auf warmem Papier, dazu Wellenbänder mit Hühnern und feine Blumen-/Zweig-Doodles. Die Seite fühlt sich an wie ein hingesetzter Stempel-Ausflug auf den Hof: handgemacht und verspielt in **Typografie, Farbe und kleinen Stempeln** — aber ruhig und simpel in **Struktur und Layout**. PRODUCT.md und SHAPE.md bleiben gültig; die Verspieltheit lebt in Material und Details, nie in der Informationsarchitektur.
 
@@ -232,7 +232,7 @@ Ein System für alle Eingaben (Text, E-Mail, Telefon, Datum, Select, Textarea) �
 ## Do's and Don'ts
 
 ### Do:
-- **Do** die Palette 1:1 aus dem Identitäts-PDF verwenden (Gelb/Grün/Altrosa/Braun).
+- **Do** die Palette 1:1 aus der Design-Abgabe verwenden (Gelb/Grün/Altrosa/Braun).
 - **Do** die H1 in Amatic aufs Papier setzen und erst danach das grosse Hero-Foto zeigen.
 - **Do** Kiesel-Badges mit hartem Schatten und leichtem Drall zeigen (Stamp Rule).
 - **Do** Grün nur als Fläche verwenden; Text-Grün ausschliesslich als abgedunkelte Mischung (`color-mix` Grün + Braun) — nie das helle Mark-Grün.
@@ -250,3 +250,47 @@ Ein System für alle Eingaben (Text, E-Mail, Telefon, Datum, Select, Textarea) �
 - **Don't** Inhalte über `opacity: 0` verstecken — der Ruhezustand bleibt vollständig sichtbar.
 - **Don't** Schwarz statt Braun, Stock-Fotos, Folklore-Kitsch oder Emoji statt gezeichneter Icons.
 - **Don't** die Eier-Übergabe je als Banner mit „ausgebucht"-Ton formulieren.
+
+## Brand-Grafiken
+
+Alle Website-Grafiken liegen in `src/assets/design-system/`. Im Einsatz sind:
+
+- `logo-abzeichen.svg` — die drei Oval-Abzeichen (Huhn/Klee/Kuh) für Navigation und Footer
+- `huegel-1-umriss.svg` — das Wellenband im Footer
+
+Die übrigen aus der Design-Abgabe extrahierten Doodles, Wellen und Eckornamente wurden entfernt. Bei Bedarf werden sie neu aus der Design-Quelle extrahiert; Farben, Typografie und Regeln in diesem Dokument bleiben massgebend.
+
+## Referenzen
+
+### Konkrete Hof-Referenzen
+
+| Site | Link | Warum passend |
+|---|---|---|
+| Leimenhof, Wenslingen | https://leimenhof.ch | Gutes Hero-Bild vom Hof, klare Headline, ruhige Sektionen, wenig Deko — nächster Verwandter zur gewählten Richtung |
+| Maag Farm, Wyssachen | https://www.maagfarm.ch | Kleine 3er-Übersicht am Anfang (Natur / Erlebnis / Ferien), warme Farbwelt |
+| Hof Icken (DE), Awwwards-nominiert | https://hof-icken.de/ | Grossflächige Bilder, klare Sparten-Navigation; Awwwards: https://www.awwwards.com/sites/hof-icken-organic-farming-and-agriculture |
+| Hof Bisibiel – Anmeldung | https://www.hof-bisibiel.ch/anmeldung | Referenz für Abo-/Chinderhof-Anmeldelogik und Formular-Tonalität |
+
+### Hero-Referenzen (Pinterest, 2026-10-20)
+
+Nutzer-Steer: Headline über dem Hero-Bild, minimaler Navbar oben; beim Scrollen wandert der Titel „Oberhusers" in die Navbar. Erst einfache Umsetzung, dann verfeinern.
+
+- https://at.pinterest.com/pin/682365781089927546/
+- https://at.pinterest.com/pin/682365781089927593/
+- https://at.pinterest.com/pin/682365781089927531/
+
+### Galerien und Gegenproben
+
+- SiteInspire – Farming & Agriculture: https://www.siteinspire.com/websites/category/farming-agriculture
+- SiteInspire – Minimal: https://www.siteinspire.com/websites/category/minimal
+- Awwwards – Minimal: https://www.awwwards.com/websites/minimal/
+- Awwwards – Food & Drink: https://www.awwwards.com/websites/food-drink/
+- Minimal Gallery – Food & Drink: https://minimal.gallery/tag/food-drink/
+- Lapa Ninja – Food & Drinks: https://www.lapa.ninja/category/food-drinks/
+- Lapa Ninja – Braun: https://www.lapa.ninja/color/brown/
+- Lapa Ninja – Grün: https://www.lapa.ninja/color/green/
+- Land-book: https://land-book.com/
+- Farm Minerals (Awwwards SOTD): https://www.awwwards.com/sites/farm-minerals — agrar-thematisch, aber sehr animiert/bunt; als Gegenprobe nützlich
+- The Scenery Vintage Farm: https://www.awwwards.com/sites/the-scenery-vintage-farm — grosse Vollbild-Fotos, Hof-Erlebnis
+- Bored Cow: https://www.awwwards.com/sites/bored-cow-2 — Milch-Thema, modernes Custom-Shopify-Design
+- Schweizer Stimmungsreferenzen: https://alpeniq.ch, https://www.beatushoehlen.swiss/en/, https://lesaintgeorges.ch
