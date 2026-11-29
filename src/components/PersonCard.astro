@@ -1,5 +1,5 @@
 ---
-import { Picture } from "astro:assets";
+import { Image } from "astro:assets";
 
 import type { Person } from "../data/menschen";
 
@@ -21,7 +21,7 @@ const text = variant === "profil" ? person.lang : person.kurz;
     class:list={["person-card", className]}
     style={`--person-bild-position: ${person.bildPosition ?? "50% 50%"}`}
 >
-    <Picture
+    <Image
         src={person.bild}
         alt={person.bildAlt}
         class="aspect-4/5 w-full rounded-3xl object-cover"
