@@ -1,8 +1,8 @@
 import type { ImageMetadata } from "astro";
 
-import fritz from "../assets/fotos/fritz-1.jpeg";
-import barbara from "../assets/fotos/barbara.jpeg";
-import anneLea from "../assets/fotos/Anne-lea.jpeg";
+import fritz from "../assets/fotos/fritz.webp";
+import barbara from "../assets/fotos/barbara.webp";
+import anneLea from "../assets/fotos/Anne-lea.webp";
 
 export interface Person {
     name: string;
