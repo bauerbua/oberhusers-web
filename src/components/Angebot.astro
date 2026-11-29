@@ -1,5 +1,5 @@
 ---
-import { Picture } from "astro:assets";
+import { Image } from "astro:assets";
 import eier from "../assets/fotos/eier.webp";
 import kinder from "../assets/fotos/traktoren.webp";
 import milch from "../assets/fotos/kaelber.webp";
@@ -62,7 +62,7 @@ const sparten = [
                 class={`rounded-2xl p-4 transition-colors duration-300 ${sparte.hoverClass}`}
             >
                 <div class="aspect-square">
-                    <Picture
+                    <Image
                         src={sparte.bild}
                         alt={sparte.alt}
                         class="object-cover w-full h-full rounded-2xl"
